@@ -1,0 +1,42 @@
+# Secrets and environment
+.env
+.env.*
+!.env.example
+
+# Dependency directories
+node_modules/
+fastnotes-react-native/node_modules/
+
+# Expo / React Native local state
+.expo/
+.expo-shared/
+fastnotes-react-native/.expo/
+fastnotes-react-native/.expo-shared/
+
+# Android local files and build artifacts
+fastnotes-react-native/android/.gradle/
+fastnotes-react-native/android/build/
+fastnotes-react-native/android/local.properties
+fastnotes-react-native/android/app/.cxx/
+fastnotes-react-native/android/app/build/
+fastnotes-react-native/android/app/debug.keystore
+
+# Package outputs and temporary files
+*.apk
+*.aab
+*.ipa
+*.keystore
+*.jks
+*.log
+*.tmp
+*.swp
+fastnotes-react-native/jest-results.json
+
+# IDE and OS files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Submission package
+HANDIN/
